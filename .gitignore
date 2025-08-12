@@ -1,0 +1,24 @@
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp
+
+# 依存関係
+node_modules/
+npm-debug.log*
+
+# ビルドファイル
+dist/
+build/
